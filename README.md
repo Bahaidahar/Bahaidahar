@@ -9,6 +9,4 @@ Frontend engineer from Almaty, Kazakhstan. 4 years of shipping user-facing produ
 - 🏆 Winner of **DECENTRATHON**, the largest hackathon in Central Asia
 - 🚀 Led web + mobile at **Livin.kz** (booking platform, Top-30 App Store KZ)
 
-**Featured:** [Qonaqzhai](https://github.com/Bahaidahar/qonaqzhai) — event marketplace with an AI planner (Gemini). Next.js + Go microservices + Flutter.
-
 📫 [LinkedIn](https://www.linkedin.com/in/bakhtiyar-yelik-248b97319/) · katiev2802@icloud.com
